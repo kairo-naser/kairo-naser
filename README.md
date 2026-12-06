@@ -6,9 +6,11 @@ I’m a Computer Science graduate focused on building **AI-powered products** at
 
 I’m documenting the journey as I learn, build, experiment, fail, improve, and ship.
 
+
 > **Build. Learn. Work. Fail. Improve. Create. Live. Document it.**
 
 ---
+
 
 ## 🚀 What I'm Building
 
